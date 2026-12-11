@@ -2,7 +2,7 @@
 
 Interface web da **JurisApoio**, plataforma que conecta mulheres vítimas de violência a advogados voluntários, com orientação jurídica gratuita, confidencial e segura.
 
-> 🔗 Back-end (API em Java/Spring Boot): [apoio-juridico-mulheres](https://github.com/Rafael-Ufvjm/apoio-juridico-mulheres)
+> 🔗 Back-end (API em Java/Spring Boot): [apoio-juridico-mulheres](https://github.com/rafaelguimaraes-dev/apoio-juridico-mulheres)
 
 ## Funcionalidades
 
@@ -43,7 +43,7 @@ A URL da API fica na variável `VITE_API_URL`, no arquivo `.env`. Por padrão el
 
 Projeto desenvolvido em equipe na UFVJM:
 
-- [@Rafael-Ufvjm](https://github.com/Rafael-Ufvjm)
+- [@rafaelguimaraes-dev](https://github.com/rafaelguimaraes-dev)
 - [@alexherivelton](https://github.com/alexherivelton)
 - [@marcioajribeiro](https://github.com/marcioajribeiro)
 - [@ChristianNetto](https://github.com/ChristianNetto)
